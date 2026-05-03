@@ -1,0 +1,5 @@
+faker
+confluent-kafka
+psycopg2-binary
+streamlit 
+plotly
